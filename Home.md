@@ -1,1 +1,1 @@
-Welcome to the ProgArk wiki!
+Nyttige linker ligger under "Ressurser".
